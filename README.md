@@ -2,10 +2,12 @@
 
 Jogo de tiro em primeira pessoa, original, em português. Campanha com 12 missões, 4 contra 4 com bots e modo de ondas.
 
+**Versão atual: 3.0.2** (28/12/2026)
+
 ## Baixar
 
-- **Computador (Windows 10 ou 11):** [Linha-de-Ruptura-Windows.zip](https://github.com/Erik221821/linha-de-ruptura/releases/latest/download/Linha-de-Ruptura-Windows.zip)
-- **Celular Android:** [Linha-de-Ruptura-Android.apk](https://github.com/Erik221821/linha-de-ruptura/releases/latest/download/Linha-de-Ruptura-Android.apk)
+- **Computador (Windows 10 ou 11):** [Linha-de-Ruptura-3.0.2-Windows.zip](https://github.com/Erik221821/linha-de-ruptura/releases/download/v3.0.2/Linha-de-Ruptura-3.0.2-Windows.zip)
+- **Celular Android:** [Linha-de-Ruptura-3.0.2-Android.apk](https://github.com/Erik221821/linha-de-ruptura/releases/download/v3.0.2/Linha-de-Ruptura-3.0.2-Android.apk)
 
 ## Instalar no computador
 
@@ -22,6 +24,6 @@ Precisa de placa de vídeo com Vulkan. O jogo escolhe sozinho a qualidade gráfi
 
 ## Jogar junto
 
-Todos precisam estar no mesmo Wi-Fi e na mesma versão. Pela internet ainda não funciona.
+Todos precisam estar no mesmo Wi-Fi e na mesma versão. A versão aparece no canto do menu do jogo. Pela internet ainda não funciona.
 
 Violência de guerra fictícia. Recomendado para maiores de 16 anos.

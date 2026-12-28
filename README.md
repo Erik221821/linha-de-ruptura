@@ -1,12 +1,12 @@
 # Linha de Ruptura
 
-Jogo de tiro em primeira pessoa, original, em português. Campanha com 12 missões, 4 contra 4 com bots e modo de ondas.
+Jogo de tiro em primeira pessoa, original, em português. Campanha com 12 missões, 4 contra 4 com ou sem bots e modo de ondas.
 
-**Versão atual: 3.1** (28/12/2026)
+**Versão atual: 3.1.2** (28/12/2026)
 
 ## Baixar
 
-- **Computador (Windows 10 ou 11):** [Linha-de-Ruptura-3.1-Windows.zip](https://github.com/Erik221821/linha-de-ruptura/releases/download/v3.1/Linha-de-Ruptura-3.1-Windows.zip)
+- **Computador (Windows 10 ou 11):** [Linha-de-Ruptura-3.1.2-Windows.zip](https://github.com/Erik221821/linha-de-ruptura/releases/download/v3.1/Linha-de-Ruptura-3.1.2-Windows.zip) (Dá para jogar o 4 contra 4 sem bots, levantar o parceiro leva 1,2 segundo e o tempo de quem caiu para enquanto ele é salvo. Quem cria a sala deve usar esta. Joga junto com a 3.1.)
 - **Celular Android:** [Linha-de-Ruptura-3.1.2-Android.apk](https://github.com/Erik221821/linha-de-ruptura/releases/download/v3.1/Linha-de-Ruptura-3.1.2-Android.apk) (Levantar o parceiro leva 1,2 segundo e o tempo de quem caiu para enquanto ele é salvo. Botão para colar o código da sala, botões PLACAR e MARCAR, botão MENU na partida, VOLTAR nos menus, lista que rola com o dedo, ajuda de mira no toque e gráfico mais leve. Entra nas salas da 3.1 do computador.)
 
 ## Instalar no computador
@@ -24,7 +24,7 @@ Precisa de placa de vídeo com Vulkan. O jogo escolhe sozinho a qualidade gráfi
 
 ## Jogar junto
 
-Todos precisam ter a mesma versão. Ela aparece no canto do menu do jogo.
+A 3.1 e a 3.1.2 jogam juntas, no computador e no celular. A versão aparece no canto do menu do jogo.
 
 **Campanha em dupla, cada um na sua casa (novo, em teste):**
 

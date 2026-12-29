@@ -2,12 +2,12 @@
 
 Jogo de tiro em primeira pessoa, original, em português. Campanha com 12 missões, 4 contra 4 com ou sem bots e modo de ondas.
 
-**Versão atual: 3.1.2** (28/12/2026)
+**Versão atual: 3.2** (28/12/2026)
 
 ## Baixar
 
-- **Computador (Windows 10 ou 11):** [Linha-de-Ruptura-3.1.2-Windows.zip](https://github.com/Erik221821/linha-de-ruptura/releases/download/v3.1/Linha-de-Ruptura-3.1.2-Windows.zip) (Dá para jogar o 4 contra 4 sem bots, levantar o parceiro leva 1,2 segundo e o tempo de quem caiu para enquanto ele é salvo. Quem cria a sala deve usar esta. Joga junto com a 3.1.)
-- **Celular Android:** [Linha-de-Ruptura-3.1.3-Android.apk](https://github.com/Erik221821/linha-de-ruptura/releases/download/v3.1/Linha-de-Ruptura-3.1.3-Android.apk) (Dá para personalizar os botões da tela: arrastar, mudar o tamanho e a visibilidade e esconder. O 4 contra 4 também pode ser criado sem bots pelo celular. Entra nas salas da 3.1 e da 3.1.2 do computador.)
+- **Computador (Windows 10 ou 11):** [Linha-de-Ruptura-3.2-Windows.zip](https://github.com/Erik221821/linha-de-ruptura/releases/download/v3.2/Linha-de-Ruptura-3.2-Windows.zip) (Dá para jogar o 4 contra 4 sem bots, levantar o parceiro leva 1,2 segundo e o tempo de quem caiu para enquanto ele é salvo. Quem cria a sala deve usar esta. Joga junto com a 3.1.)
+- **Celular Android:** [Linha-de-Ruptura-3.2-Android.apk](https://github.com/Erik221821/linha-de-ruptura/releases/download/v3.2/Linha-de-Ruptura-3.2-Android.apk) (Dá para personalizar os botões da tela: arrastar, mudar o tamanho e a visibilidade e esconder. O 4 contra 4 também pode ser criado sem bots pelo celular. Entra nas salas da 3.1 e da 3.1.2 do computador.)
 
 ## Instalar no computador
 

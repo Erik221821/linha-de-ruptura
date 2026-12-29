@@ -4,14 +4,14 @@ Antes chamado de Linha de Ruptura.
 
 Jogo de tiro em primeira pessoa, original, em português. Campanha com 12 missões, uma missão furtiva e a fase piloto do jogo 2, no Rio de Janeiro, sozinho ou em até 4 pessoas, 4 contra 4 com ou sem bots e modo de ondas.
 
-**Versão atual: 3.4** (29/12/2026)
+**Versão atual: 3.4.1** (29/12/2026)
 
 ## Baixar
 
-- **Computador (Windows 10 ou 11):** [Rupture-Line-3.4-Windows.zip](https://github.com/Erik221821/linha-de-ruptura/releases/download/v3.4/Rupture-Line-3.4-Windows.zip) (Fase piloto do jogo 2, no Rio de Janeiro, e nome novo.)
+- **Computador (Windows 10 ou 11):** [Rupture-Line-3.4.1-Windows.zip](https://github.com/Erik221821/linha-de-ruptura/releases/download/v3.4.1/Rupture-Line-3.4.1-Windows.zip) (Pistolas seguradas do jeito certo e gol que não atravessa mais.)
 - **Celular Android:** [Rupture-Line-3.4-Android.apk](https://github.com/Erik221821/linha-de-ruptura/releases/download/v3.4/Rupture-Line-3.4-Android.apk) (Fase piloto do jogo 2, no Rio de Janeiro, e nome novo.)
 
-**Para jogar junto, todos precisam ter a 3.4.** Ela não entra em sala da 3.3.
+**Para jogar junto, todos precisam ter a 3.4 ou a 3.4.1.** Elas não entram em sala da 3.3.
 
 Versão anterior, para quem ainda joga em sala da 3.3: [computador 3.3](https://github.com/Erik221821/linha-de-ruptura/releases/download/v3.3/Linha-de-Ruptura-3.3-Windows.zip) e [Android 3.3](https://github.com/Erik221821/linha-de-ruptura/releases/download/v3.3/Linha-de-Ruptura-3.3-Android.apk).
 

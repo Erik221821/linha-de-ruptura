@@ -7,7 +7,7 @@ Jogo de tiro em primeira pessoa, original, em português. Campanha com 12 missõ
 ## Baixar
 
 - **Computador (Windows 10 ou 11):** [Linha-de-Ruptura-3.2.3-Windows.zip](https://github.com/Erik221821/linha-de-ruptura/releases/download/v3.2/Linha-de-Ruptura-3.2.3-Windows.zip) (Missão furtiva, menu mais simples, nome do jogador e escolha de lado no 4 contra 4.)
-- **Celular Android:** [Linha-de-Ruptura-3.2.2-Android.apk](https://github.com/Erik221821/linha-de-ruptura/releases/download/v3.2/Linha-de-Ruptura-3.2.2-Android.apk) (Campanha com até 4 amigos. Todos precisam ter a 3.2.2.)
+- **Celular Android:** [Linha-de-Ruptura-3.2.3-Android.apk](https://github.com/Erik221821/linha-de-ruptura/releases/download/v3.2/Linha-de-Ruptura-3.2.3-Android.apk) (Código dos botões, nome do jogador, missão furtiva e escolha de lado no 4 contra 4.)
 
 **Para jogar junto, todos precisam ter a 3.2.3.** Ela não entra em sala da 3.1.
 

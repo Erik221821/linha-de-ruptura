@@ -1,15 +1,15 @@
 # Linha de Ruptura
 
-Jogo de tiro em primeira pessoa, original, em português. Campanha com 12 missões, sozinho ou em até 4 pessoas, 4 contra 4 com ou sem bots e modo de ondas.
+Jogo de tiro em primeira pessoa, original, em português. Campanha com 12 missões e uma missão furtiva, sozinho ou em até 4 pessoas, 4 contra 4 com ou sem bots e modo de ondas.
 
-**Versão atual: 3.2.2** (29/12/2026)
+**Versão atual: 3.2.3** (29/12/2026)
 
 ## Baixar
 
-- **Computador (Windows 10 ou 11):** [Linha-de-Ruptura-3.2.2-Windows.zip](https://github.com/Erik221821/linha-de-ruptura/releases/download/v3.2/Linha-de-Ruptura-3.2.2-Windows.zip) (Campanha com até 4 amigos. Todos precisam ter a 3.2.2.)
+- **Computador (Windows 10 ou 11):** [Linha-de-Ruptura-3.2.3-Windows.zip](https://github.com/Erik221821/linha-de-ruptura/releases/download/v3.2/Linha-de-Ruptura-3.2.3-Windows.zip) (Missão furtiva, menu mais simples, nome do jogador e escolha de lado no 4 contra 4.)
 - **Celular Android:** [Linha-de-Ruptura-3.2.2-Android.apk](https://github.com/Erik221821/linha-de-ruptura/releases/download/v3.2/Linha-de-Ruptura-3.2.2-Android.apk) (Campanha com até 4 amigos. Todos precisam ter a 3.2.2.)
 
-**Para jogar junto, todos precisam ter a 3.2.2.** Ela não entra em sala da 3.1.
+**Para jogar junto, todos precisam ter a 3.2.3.** Ela não entra em sala da 3.1.
 
 Versão anterior, para quem ainda joga em sala da 3.1: [computador 3.1.2](https://github.com/Erik221821/linha-de-ruptura/releases/download/v3.1/Linha-de-Ruptura-3.1.2-Windows.zip) e [Android 3.1.3](https://github.com/Erik221821/linha-de-ruptura/releases/download/v3.1/Linha-de-Ruptura-3.1.3-Android.apk). Todas as 3.1 jogam entre si.
 
@@ -34,12 +34,12 @@ Todos precisam ter a mesma versão. Ela aparece no canto do menu do jogo.
 
 Na campanha com amigos não há aliados do computador: são só vocês. Com 3 ou 4 pessoas as missões ficam mais difíceis.
 
-1. Um abre **CAMPANHA COM AMIGOS**, clica em **CRIAR SALA PELA INTERNET** e manda o código para os amigos.
+1. Um abre **MULTIJOGADOR**, depois **CAMPANHA COM AMIGOS**, clica em **CRIAR SALA PELA INTERNET** e manda o código para os amigos.
 2. Cada amigo cola o código e clica em **ENTRAR COM O CÓDIGO**.
 3. Se aparecer um aviso no lugar do código, troquem: outro amigo cria a sala. Depende do roteador e da operadora, e em algumas casas não funciona.
 
 Mande o código só para quem você conhece, porque ele contém o endereço da sua internet.
 
-**Na mesma casa:** a campanha usa **CRIAR SALA NESTA CASA**. O 4 contra 4 (até 8 pessoas) e o modo de ondas (até 4) ficam em **JOGAR EM REDE** e funcionam melhor no mesmo Wi-Fi. Pela internet dá para tentar, também com código.
+**Na mesma casa:** a campanha usa **CRIAR SALA NESTA CASA**. O 4 contra 4 (até 8 pessoas) e o modo de ondas (até 4) ficam em **MULTIJOGADOR**, na opção **SALA**, e funcionam melhor no mesmo Wi-Fi. Pela internet dá para tentar, também com código.
 
 Violência de guerra fictícia. Recomendado para maiores de 16 anos.

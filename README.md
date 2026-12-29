@@ -1,22 +1,24 @@
-# Linha de Ruptura
+# Rupture Line
 
-Jogo de tiro em primeira pessoa, original, em português. Campanha com 12 missões e uma missão furtiva, sozinho ou em até 4 pessoas, 4 contra 4 com ou sem bots e modo de ondas.
+Antes chamado de Linha de Ruptura.
 
-**Versão atual: 3.3** (29/12/2026)
+Jogo de tiro em primeira pessoa, original, em português. Campanha com 12 missões, uma missão furtiva e a fase piloto do jogo 2, no Rio de Janeiro, sozinho ou em até 4 pessoas, 4 contra 4 com ou sem bots e modo de ondas.
+
+**Versão atual: 3.4** (29/12/2026)
 
 ## Baixar
 
-- **Computador (Windows 10 ou 11):** [Linha-de-Ruptura-3.3-Windows.zip](https://github.com/Erik221821/linha-de-ruptura/releases/download/v3.3/Linha-de-Ruptura-3.3-Windows.zip) (Sala personalizada, 6 armas secundárias novas, recarga mais rápida e bots que atacam.)
+- **Computador (Windows 10 ou 11):** [Rupture-Line-3.4-Windows.zip](https://github.com/Erik221821/linha-de-ruptura/releases/download/v3.4/Rupture-Line-3.4-Windows.zip) (Fase piloto do jogo 2, no Rio de Janeiro, e nome novo.)
 - **Celular Android:** [Linha-de-Ruptura-3.3-Android.apk](https://github.com/Erik221821/linha-de-ruptura/releases/download/v3.3/Linha-de-Ruptura-3.3-Android.apk) (Tirar e colocar tudo na tela, sala personalizada, 6 armas novas e recarga mais rápida.)
 
-**Para jogar junto, todos precisam ter a 3.3.** Ela não entra em sala da 3.2.
+**Para jogar junto, todos precisam ter a 3.4.** Ela não entra em sala da 3.3.
 
-Versão anterior, para quem ainda joga em sala da 3.2: [computador 3.2.3](https://github.com/Erik221821/linha-de-ruptura/releases/download/v3.2/Linha-de-Ruptura-3.2.3-Windows.zip) e [Android 3.2.3](https://github.com/Erik221821/linha-de-ruptura/releases/download/v3.2/Linha-de-Ruptura-3.2.3-Android.apk).
+Versão anterior, para quem ainda joga em sala da 3.3: [computador 3.3](https://github.com/Erik221821/linha-de-ruptura/releases/download/v3.3/Linha-de-Ruptura-3.3-Windows.zip) e [Android 3.3](https://github.com/Erik221821/linha-de-ruptura/releases/download/v3.3/Linha-de-Ruptura-3.3-Android.apk).
 
 ## Instalar no computador
 
 1. Clique com o botão direito no zip e escolha **Extrair tudo**. Sem extrair, o jogo não abre.
-2. Abra **Linha de Ruptura.exe**.
+2. Abra **Rupture Line.exe**.
 3. Se aparecer um aviso azul do Windows, clique em **Mais informações** e depois em **Executar assim mesmo**. O aviso aparece porque o jogo é caseiro e não tem assinatura de empresa.
 
 Precisa de placa de vídeo com Vulkan. O jogo escolhe sozinho a qualidade gráfica na primeira vez. Funciona com controle Xbox ou teclado e mouse.

@@ -2,16 +2,16 @@
 
 Jogo de tiro em primeira pessoa, original, em português. Campanha com 12 missões e uma missão furtiva, sozinho ou em até 4 pessoas, 4 contra 4 com ou sem bots e modo de ondas.
 
-**Versão atual: 3.2.3** (29/12/2026)
+**Versão atual: 3.3** (29/12/2026)
 
 ## Baixar
 
-- **Computador (Windows 10 ou 11):** [Linha-de-Ruptura-3.2.3-Windows.zip](https://github.com/Erik221821/linha-de-ruptura/releases/download/v3.2/Linha-de-Ruptura-3.2.3-Windows.zip) (Missão furtiva, menu mais simples, nome do jogador e escolha de lado no 4 contra 4.)
+- **Computador (Windows 10 ou 11):** [Linha-de-Ruptura-3.3-Windows.zip](https://github.com/Erik221821/linha-de-ruptura/releases/download/v3.3/Linha-de-Ruptura-3.3-Windows.zip) (Sala personalizada, 6 armas secundárias novas, recarga mais rápida e bots que atacam.)
 - **Celular Android:** [Linha-de-Ruptura-3.2.3-Android.apk](https://github.com/Erik221821/linha-de-ruptura/releases/download/v3.2/Linha-de-Ruptura-3.2.3-Android.apk) (Código dos botões, nome do jogador, missão furtiva e escolha de lado no 4 contra 4.)
 
-**Para jogar junto, todos precisam ter a 3.2.3.** Ela não entra em sala da 3.1.
+**Para jogar junto, todos precisam ter a 3.3.** Ela não entra em sala da 3.2.
 
-Versão anterior, para quem ainda joga em sala da 3.1: [computador 3.1.2](https://github.com/Erik221821/linha-de-ruptura/releases/download/v3.1/Linha-de-Ruptura-3.1.2-Windows.zip) e [Android 3.1.3](https://github.com/Erik221821/linha-de-ruptura/releases/download/v3.1/Linha-de-Ruptura-3.1.3-Android.apk). Todas as 3.1 jogam entre si.
+Versão anterior, para quem ainda joga em sala da 3.2: [computador 3.2.3](https://github.com/Erik221821/linha-de-ruptura/releases/download/v3.2/Linha-de-Ruptura-3.2.3-Windows.zip) e [Android 3.2.3](https://github.com/Erik221821/linha-de-ruptura/releases/download/v3.2/Linha-de-Ruptura-3.2.3-Android.apk).
 
 ## Instalar no computador
 
@@ -39,6 +39,8 @@ Na campanha com amigos não há aliados do computador: são só vocês. Com 3 ou
 3. Se aparecer um aviso no lugar do código, troquem: outro amigo cria a sala. Depende do roteador e da operadora, e em algumas casas não funciona.
 
 Mande o código só para quem você conhece, porque ele contém o endereço da sua internet.
+
+**Sala personalizada:** no 4 contra 4, quem cria a sala abre **SALA PERSONALIZADA** e escolhe rodadas ou pontos, tempo, armas, vida, granadas, minimapa e bots.
 
 **Na mesma casa:** a campanha usa **CRIAR SALA NESTA CASA**. O 4 contra 4 (até 8 pessoas) e o modo de ondas (até 4) ficam em **MULTIJOGADOR**, na opção **SALA**, e funcionam melhor no mesmo Wi-Fi. Pela internet dá para tentar, também com código.
 
